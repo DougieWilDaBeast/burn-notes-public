@@ -64,8 +64,8 @@ one-time unlock (EUR 3.99), with no subscription. Without it you keep your two f
 
 ## Where it is
 
-Coming to Android and iPhone soon. On Android it is in closed testing on Google Play, and the
-iPhone version is with Apple for review. Tested on a Samsung Galaxy S25.
+Out now on iPhone: [Burnpage on the App Store](https://apps.apple.com/app/id6846055578). On
+Android it is in closed testing on Google Play, with the public release coming soon.
 
 ## How it was made
 
