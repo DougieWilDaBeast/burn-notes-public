@@ -74,6 +74,9 @@ apps, alongside [Eisenhower Matrix](https://willtoforge.com/eisenhower-matrix/).
 
 ## What is in this repository
 
-This is the project's public face, not its source. It holds this page, its pictures and the
+This is the project's public face, not its source. It holds this page, its picture and the
 licence. The code, the tests and the design documents are kept in a private repository. All rights
 are reserved; see [LICENSE](LICENSE).
+
+This repository is written by a publish step from the private one; changes made here directly are
+overwritten.
