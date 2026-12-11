@@ -64,8 +64,8 @@ one-time unlock (EUR 3.99), with no subscription. Without it you keep your two f
 
 ## Where it is
 
-Being tested on a Samsung Galaxy S25. On Android it is going into closed testing on Google Play,
-and on iPhone into TestFlight. Not yet on the stores.
+Coming to Android and iPhone soon. On Android it is in closed testing on Google Play, and the
+iPhone version is with Apple for review. Tested on a Samsung Galaxy S25.
 
 ## How it was made
 
