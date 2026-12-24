@@ -1,7 +1,7 @@
 # Burnpage: Write and Burn
 
 <p align="center">
-  <img src="images/five-screens.png" width="100%" alt="Five Burnpage screens with a made-up note: the note typed on a plain dark page with Keep and Burn buttons; the Let it burn sheet with five materials (paper, parchment, notebook, leaf, wood), Slow, Natural and Fast, a fire sound switch and Light it; then three moments of the same paper page burning, from a small ring of flame near the bottom to a wide charred hole eating through the words">
+  <img src="images/five-screens.png" width="100%" alt="Five Burnpage screens with a made-up note: the note typed on a sheet of paper, with Keep and Burn buttons; the material picker over a parchment page, with paper, parchment, notebook, leaf and wood; the page ready to light, browning under a small lighter flame; the page burning, with flames racing up through the words around a charred hole; and the end, a few falling flakes of ash over the words Gone for good and a Done button">
 </p>
 
 **A private writing app for the things you need to get out of your head. Type it, say it or write
@@ -16,8 +16,8 @@ It is not a messaging app. Nothing is sent to anyone, and there is no account.
 - **Write freely.** A clean, quiet page. Type, speak (the phone turns speech into text on the phone
   itself, and no audio is kept), write or draw with a finger or stylus, and add emoji. Long notes
   split into pages.
-- **Keep it or burn it.** Kept notes stay on the phone. **Burn…** asks how it should go: the
-  material and the speed, Slow, Natural or Fast.
+- **Keep it or burn it.** Kept notes stay on the phone. **Burn** goes straight to the page,
+  ready to light. The material and the speed, Slow, Natural or Fast, are set on the writing page.
 - **Light it yourself.** Hold a finger on the page and it heats, browns, then catches where you
   touched. A second touch starts a second fire.
 - **A burn that behaves like fire.** An uneven front, scorch ahead of it, a glowing ember rim,
