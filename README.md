@@ -1,5 +1,7 @@
 # Burnpage: Write and Burn
 
+**Write it. Burn it. Gone for good.**
+
 <p align="center">
   <img src="images/five-screens.png" width="100%" alt="Five Burnpage screens with a made-up note: the note typed on a sheet of paper, with Keep and Burn buttons; the material picker over a parchment page, with paper, parchment, notebook, leaf and wood; the page ready to light, browning under a small lighter flame; the page burning, with flames racing up through the words around a charred hole; and the end, a few falling flakes of ash over the words Gone for good and a Done button">
 </p>
