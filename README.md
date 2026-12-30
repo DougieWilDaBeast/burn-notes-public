@@ -28,7 +28,11 @@ It is not a messaging app. Nothing is sent to anyone, and there is no account.
 - **Pause, and the fire dies down.** The flames settle and the embers cool. Then carry on from the
   same edge, or keep what is left. A part-burned page keeps its damage and can be burned further,
   never repaired.
+- **Burn one page or the whole note.** Take the pages one by one, or stack them and light them
+  together: the fire eats down through every page.
 - **Quick burn** from the home screen: hold a note and burn it the way you last chose.
+- **In your language and your light.** 73 languages, light and dark themes, and layouts for iPhone,
+  iPad and Android tablets.
 
 ## Private by design
 
@@ -60,13 +64,13 @@ one-time unlock (EUR 3.99), with no subscription. Without it you keep your two f
 - **Studied from real fire.** The look was tuned against frame-by-frame studies of real paper and
   wood burning, and the material and char textures were made with an image model and then tuned by
   hand.
-- **Tested off the phone.** Over a hundred unit tests cover the burn field, page layout, the pause
+- **Tested off the phone.** Hundreds of automated tests cover the burn field, page layout, the pause
   sequence, handwriting, the encrypted store and the free weeks, and burn frames can be rendered on
   a computer to check a change before it reaches a phone.
 
 ## Where it is
 
-Out now on iPhone: [Burnpage on the App Store](https://apps.apple.com/app/id6846055578), in most
+Out now on iPhone and iPad: [Burnpage on the App Store](https://apps.apple.com/app/id6846055578), in most
 countries. In the EU it follows shortly, once Apple finishes its checks. On Android it is in closed
 testing on Google Play, with the public release coming soon.
 
