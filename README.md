@@ -71,8 +71,7 @@ one-time unlock (EUR 3.99), with no subscription. Without it you keep your two f
 ## Where it is
 
 Out now on iPhone and iPad: [Burnpage on the App Store](https://apps.apple.com/app/id6846055578), in most
-countries. In the EU it follows shortly, once Apple finishes its checks. On Android it is in closed
-testing on Google Play, with the public release coming soon.
+countries, the EU included. On Android it is in closed testing on Google Play, with the public release coming soon.
 
 ## How it was made
 
